@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.steve {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+#img-caption {
+  text-align: center;
+  margin-top: 10px;
+  font-style: italic;
+  color: #555;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+#tribute-info h3 {
+  font-size: 1.2rem;
+  color: #444;
+  text-align: center;
+  margin-top: 30px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+#title {
+  text-align: center;
+  margin-top: 30px;
+}
+#img-div {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  
+  /* Make it full width */
+  width: 100%;
+  box-sizing: border-box; /* Ensures padding doesn't exceed the width */
+  margin: 0 auto 20px auto;
+}
+
+#tribute-info h2 {
+  text-align: center;
+  font-weight: bold;
+}
+
+
+#tribute-info ul li {
+  margin-bottom: 15px; /* space between list items */
+  line-height: 1.6;
+}
+#title {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 30px;
+}
+#tribute-info ul {
+  list-style-position: outside;
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  padding-left: 20px;
+}
+.steve p {
+  font-style: italic;
+}
